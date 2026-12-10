@@ -1,0 +1,1 @@
+export const W=1100,H=620,ENERGY_COST=12,TIME_BONUS=8;
