@@ -1,0 +1,1 @@
+import{s}from'./gameState.js';export function tick(dt){if(s.mode==='playing'){s.time=Math.max(0,s.time-dt);if(s.time<=0||s.energy<=0)s.mode='lost';}}export const scoreText=()=>String(s.score).padStart(4,'0');
