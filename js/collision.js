@@ -1,0 +1,1 @@
+export function hit(x,y,n,r=44){return Math.hypot(x-n.x,y-n.y)<r;}
