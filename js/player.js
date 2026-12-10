@@ -1,0 +1,1 @@
+import{s}from'./gameState.js';export const select=i=>{s.selected=i;};export const rotate=d=>{s.angle+=d;};
