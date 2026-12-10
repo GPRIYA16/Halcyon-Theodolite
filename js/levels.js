@@ -1,0 +1,1 @@
+export const levels={1:{name:'SHELTERED COVE',goal:1,nodes:[{x:260,y:300},{x:840,y:300}],routes:[[0,1]]},2:{name:'MOON-TIDE CHALLENGE',goal:3,nodes:[{x:170,y:230},{x:510,y:145},{x:875,y:250},{x:530,y:470}],routes:[[0,1],[1,2],[1,3]]}};
