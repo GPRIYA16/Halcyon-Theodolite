@@ -1,0 +1,1 @@
+import{s}from'./gameState.js';import{levels}from'./levels.js';export const nodes=()=>levels[s.level].nodes;export function aligned(a,b){let n=nodes(),want=Math.atan2(n[b].y-n[a].y,n[b].x-n[a].x),d=Math.atan2(Math.sin(s.angle-want),Math.cos(s.angle-want));return Math.abs(d)<.16;}
